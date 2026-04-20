@@ -1,0 +1,5 @@
+.venv
+.vscode
+sample_images
+Processed_Images
+.DS_Store
