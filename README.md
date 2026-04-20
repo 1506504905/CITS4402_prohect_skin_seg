@@ -1,6 +1,6 @@
 # CITS4402 Computer Vision Group Project
 
-Face detection based on skin segmentation
+Face detection based on skin segmentation was added based on Liam's code
 
 ## Group Members
 
