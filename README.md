@@ -1,5 +1,7 @@
 # CITS4402 Computer Vision Group Project
 
+Face detection based on skin segmentation
+
 ## Group Members
 
 - Nam Tran (24149594)
